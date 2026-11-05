@@ -14,6 +14,8 @@ No sign-up, no password. You land in a seeded company as an admin. Demo data res
 
 A Turkish-first HR SaaS for small and mid-size companies: employees, leave, assets, shifts,
 onboarding, performance, surveys, documents and reports, with a per-tenant AI assistant.
+The whole interface is bilingual (Turkish and English, about 2,850 translated strings with an
+automated check for untranslated text); the live demo opens in English.
 Built April–September 2026 by two co-founders; a companion Azure-native sales CRM
 (Cloudwise Marketing) manages tenants, billing and demo provisioning.
 
