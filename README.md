@@ -4,7 +4,7 @@
 > this repository documents the architecture, the numbers and how to try the live demo.
 
 **Try it:** _(demo URL)_ → click **"Demo hesabıyla gir"** (sign in with the demo account).
-No sign-up, no password. You land in a seeded company as an admin. Demo data resets nightly.
+No sign-up, no password. You land in a seeded company as an admin.
 
 **Screenshots:** see [`screenshots/`](./screenshots) _(add after deploy)_ · **Video walkthrough:** _(Loom link)_
 
@@ -62,8 +62,8 @@ art. 53), public holidays, half days, accrual and carry-over, approval with coun
 reserved-days accounting with an atomic cancel RPC.
 
 **Demo tenants.** The sales CRM provisions trial tenants in one call: tenant + admin user +
-seeded departments, 12 employees, leave, assets, announcements, cafeteria menu. A nightly
-job (`demo_reset_tenant()` + reseed) keeps the public demo clean.
+seeded departments, 12 employees, leave, assets, announcements, cafeteria menu. A reset
+function (`demo_reset_tenant()` + reseed) restores the public demo to a clean state.
 
 **Azure migration (prepared, not executed).** Bicep (7 modules), App Service Linux (Node 22),
 PostgreSQL Flexible Server (Entra-only, private network), Managed Identity, Key Vault,
